@@ -1,10 +1,10 @@
 import { useState } from 'react'
-import Clients from './views/clients'
 import Dashboard from './views/dashboard'
+import Clients from './views/clients'
 import Orders from './views/orders'
 
 function App() {
-  const [activeTab, setActiveTab] = useState('clients')
+  const [activeTab, setActiveTab] = useState('dashboard')
 
   return (
     <div className="min-h-screen bg-gray-100">
